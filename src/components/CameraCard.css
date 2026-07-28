@@ -1,0 +1,115 @@
+.camera-card {
+  position: relative;
+  background: #fff;
+  border: 1.5px solid var(--panel-border);
+  border-radius: 16px;
+  padding: 16px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.camera-card--selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.camera-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.01em;
+}
+
+.camera-card__art {
+  width: 100%;
+  aspect-ratio: 1.3 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 30%;
+  margin-bottom: 4px;
+}
+
+.camera-card__name {
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 4px 0 4px;
+  color: var(--ink);
+}
+
+.camera-card__tagline {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  margin: 0 0 12px;
+  min-height: 52px;
+}
+
+.camera-card__tagline a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.camera-card__tagline a:hover {
+  text-decoration: underline;
+}
+
+.camera-card__colors {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.camera-card__swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+  outline: 1.5px solid #DAD6EC;
+  background: var(--swatch);
+  cursor: pointer;
+  padding: 0;
+}
+
+.camera-card__swatch--active {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.camera-card__footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.camera-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.camera-card__price-list {
+  font-size: 12.5px;
+  color: var(--sale);
+  text-decoration: line-through;
+}
+
+.camera-card__price-sale {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+}
